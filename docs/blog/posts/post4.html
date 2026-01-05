@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AxelBase – Crypto Address Detector</title>
+    <link rel="icon" href="../../AxelLab-Logo.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    
+		<link href="../../_app/immutable/assets/0.kl0Q0QDB.css" rel="stylesheet">
+		<link href="../../_app/immutable/assets/7.DlBWtUyz.css" rel="stylesheet">
+		<link rel="modulepreload" href="../../_app/immutable/entry/start.Br2UDtEy.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/R805oW5g.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/KCTTaP5B.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/CLUsTD1R.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/C7Wwzelo.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/DPZR1g9B.js">
+		<link rel="modulepreload" href="../../_app/immutable/entry/app.ByEUehrY.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/BAwmOlX1.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/owzYa0cL.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/D3W8_A9D.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/BdPjuNjW.js">
+		<link rel="modulepreload" href="../../_app/immutable/nodes/0.BSJZDdeP.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/DVq1eTZ3.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/fRlRCtIq.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/BKKN2zQb.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/jR_4v5Gk.js">
+		<link rel="modulepreload" href="../../_app/immutable/nodes/7.D12e2HhF.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/CDLybkjM.js"><!--led0iy--><meta name="description" content="Understand the three confidence tiers in address detection and how they help evaluate result reliability."/> <meta property="og:title" content="Confidence Levels: Exact, Format, and Ecosystem Matching | Crypto Address Detector"/> <meta property="og:description" content="Understand the three confidence tiers in address detection and how they help evaluate result reliability."/> <meta property="og:url" content="../../blog/posts/post4"/> <meta property="og:type" content="article"/> <meta name="twitter:card" content="summary_large_image"/><!----><title>Confidence Levels: Exact, Format, and Ecosystem Matching | Crypto Address Detector</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+  </head>
+
+  <body data-bs-theme="light">
+    <div id="sveltekit"><!--[--><!--[--><!----><header class="custom-navbar sticky-top svelte-12qhfyh"><nav class="container d-flex justify-content-between align-items-center py-3"><div class="d-flex align-items-center gap-3"><a href="../../" class="d-flex align-items-center text-decoration-none"><img src="../../AxelLab-Logo.ico" alt="Logo" style="height: 42px;" class="me-2 logo-anim svelte-12qhfyh"/> <span class="brand-text svelte-12qhfyh">AxelBase</span></a> <div class="position-relative ms-3"><button class="bmac-button d-flex align-items-center gap-2 svelte-12qhfyh"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M2,21V19H20V21H2M20,8V5H4V8H20M20,10H4V13C4,14.38 4.5,15.63 5.31,16.58L11.64,19H12.36L18.69,16.58C19.5,15.63 20,14.38 20,13V10M16,2H8V4H16V2Z"></path></svg> <span class="fw-bold">Buy me a Coffee</span></button> <!--[!--><!--]--></div></div> <ul class="d-none d-lg-flex align-items-center gap-4 m-0 list-unstyled"><li><a class="nav-link-fancy svelte-12qhfyh" href="../../">Home</a></li> <li><a class="nav-link-fancy svelte-12qhfyh" href="../../#about">About</a></li> <li><a class="nav-link-fancy svelte-12qhfyh" href="../../#how-to-use">How to Use</a></li> <li><a class="nav-link-fancy svelte-12qhfyh" href="../../#faq">FAQ</a></li> <li><a class="nav-link-fancy svelte-12qhfyh" href="../../blog">Blog</a></li></ul></nav></header> <main><!--[--><!----><div class="container fade-in post-layout svelte-led0iy"><div class="breadcrumbs svelte-led0iy"><a href="../../blog" class="svelte-led0iy">Blog</a> <span>/</span> <p class="svelte-led0iy">Confidence Levels: Exact, Format, and Ecosystem Matching</p></div> <article class="prose svelte-led0iy"><h1 class="svelte-led0iy">Confidence Levels: Exact, Format, and Ecosystem Matching</h1> <p class="post-meta svelte-led0iy">Published: January 05, 2026</p> <p class="svelte-led0iy">Confidence scoring provides users with a clear understanding of detection reliability. The system employs three distinct levels to communicate how strongly an address matches a particular blockchain format.</p> <p class="svelte-led0iy">The highest confidence level is Exact match. This occurs when the address passes not only format validation but also a strict checksum verification where implemented. Checksum validation uses mathematical algorithms built into certain encoding schemes to detect typing errors or corruption. For example, Base58Check addresses include a four-byte checksum derived from double SHA-256 hashing of the payload. When strict mode is enabled and this checksum verifies correctly, the system assigns Exact match confidence.</p> <h2 class="svelte-led0iy">Format Match Level</h2> <p class="svelte-led0iy">Format match represents the standard confidence level for most detections. This level activates when the address perfectly conforms to a blockchain's structural rules, including prefix, length, and character set requirements. The majority of detections fall into this category because many blockchains rely primarily on format adherence for validity. Ethereum addresses, for instance, achieve Format match through the fixed forty-two character length and hexadecimal content following the 0x prefix.</p> <p class="svelte-led0iy">Solana addresses demonstrate Format match through their specific Base58 encoding within the forty-three to forty-four character range, excluding certain starting patterns reserved for other uses. These precise structural requirements provide strong assurance even without additional checksum layers.</p> <h3 class="svelte-led0iy">Ecosystem Match Explained</h3> <ul class="svelte-led0iy"><li class="svelte-led0iy">Exact match: Checksum-verified highest reliability</li> <li class="svelte-led0iy">Format match: Structural compliance standard assurance</li> <li class="svelte-led0iy">Ecosystem match: Broader family identification</li></ul> <p class="svelte-led0iy">Ecosystem match serves as the lowest confidence tier for broader identification. Certain blockchains share addressing schemes within larger families. The Cosmos ecosystem provides a prime example, where numerous chains use Bech32 encoding with different human-readable parts like cosmos1, osmo1, or juno1. When an address matches the Bech32 structure but the specific prefix does not correspond to an individually listed chain, the system returns Ecosystem match for Cosmos SDK Chain.</p> <p class="svelte-led0iy">The confidence system operates hierarchically. The detection engine prioritizes Exact match when available, followed by Format match, and finally Ecosystem match if applicable. Multiple confidence levels can appear for the same address if it satisfies different criteria across patterns. This multi-match capability proves valuable when addresses conform to overlapping standards.</p> <p class="svelte-led0iy">Strict mode toggle influences confidence assignment significantly. When disabled, the system relies exclusively on format and ecosystem checks, capping confidence at Format match or lower. Enabling strict mode unlocks Exact match potential for supported encodings that include verifiable checksums.</p> <p class="svelte-led0iy">Understanding these levels empowers users to assess result trustworthiness. Exact match offers the strongest assurance of correctness. Format match provides high reliability for most practical purposes, especially on chains without additional checksum layers. Ecosystem match guides users toward related networks when precise identification remains ambiguous.</p> <h2 class="svelte-led0iy">Practical Applications</h2> <p class="svelte-led0iy">The tiered approach balances accuracy with comprehensiveness. Users benefit from this nuance in various scenarios. Payment processors can require Exact match for high-value transactions. Wallet applications might accept Format match for standard operations. Researchers exploring ecosystem addresses gain value from broader Ecosystem matches.</p> <h2 class="svelte-led0iy">FAQ</h2> <details class="svelte-led0iy"><summary class="svelte-led0iy">What triggers Exact match?</summary> <p class="svelte-led0iy">Exact match requires successful checksum validation in strict mode for encodings that support it.</p></details> <details class="svelte-led0iy"><summary class="svelte-led0iy">Why do some addresses show multiple confidences?</summary> <p class="svelte-led0iy">Overlapping format rules between related or similar blockchains cause multiple applicable patterns.</p></details> <details class="svelte-led0iy"><summary class="svelte-led0iy">Is Ecosystem match reliable?</summary> <p class="svelte-led0iy">It indicates strong structural similarity to a blockchain family, useful for initial categorization.</p></details> <p class="italic-note svelte-led0iy">Confidence levels deliver transparent, graduated results that reflect real-world format complexities across blockchains.</p></article></div><!----><!--]--></main> <footer class="custom-footer svelte-12qhfyh"><div class="container d-flex flex-column flex-md-row justify-content-between align-items-center"><p class="m-0">© 2026 AxelBase Crypto Address Type Detector</p> <div class="d-flex gap-4"><a href="../../privacy" class="footer-link svelte-12qhfyh">Privacy Policy</a> <a href="../../terms" class="footer-link svelte-12qhfyh">Terms &amp; Conditions</a></div></div></footer><!----><!--]--> <!--[!--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_b0ouev = {
+						base: new URL("../..", location).pathname.slice(0, -1),
+						assets: "/crypto-address-detector"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../../_app/immutable/entry/start.Br2UDtEy.js"),
+						import("../../_app/immutable/entry/app.ByEUehrY.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 7],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+      defer
+    ></script>
+  </body>
+</html>
